@@ -3,11 +3,10 @@ OmegaLinux is an Arch Linux based linux distro (with an ubuntu variant), that us
 
 Download:
 
-[NEXT (Arch Base, main version)](https://github.com/omega-linux/releases/releases/tag/seaopen-r2)
+[NEXT (Arch Base, main version)](https://github.com/omega-linux/releases/releases/tag/seaopen-r3)
 
 [3.5 (Ubuntu base, lighter)](https://github.com/omega-linux/releases/releases/tag/3.5)
-<img width="1174" height="940" alt="imagen" src="https://github.com/user-attachments/assets/11ae2f18-53b0-41c3-9c4c-92e699383e1d" />
-note: moved back to lubuntu base because of issues, there is still a little chance arch base can come back
+<img width="837" height="801" alt="image" src="https://github.com/user-attachments/assets/c6607df3-d3a5-4993-8483-470f718a8305" />
 
 # OmegaLinux can work on:
 - 1 GB of ram (2 gb recommended)
