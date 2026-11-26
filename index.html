@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OmegaLinux</title>
+<meta name="description" content="OmegaLinux is a lightweight Linux distro with LXDE, made for low-cost, low-end and old hardware.">
+<link rel="icon" type="image/png" href="assets/oslogo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --ink: #0b2a3a;
+    --muted: #46636f;
+    --accent: #2606fd;
+    --accent-strong: #065a78;
+    --on-accent: #ffffff;
+    --border: #c9e0e8;
+    --focus: #0a7ea4;
+    color-scheme: light;
+  }
+  :root {
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+  *, *::before, *::after { box-sizing: inherit; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+
+  main {
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem 4rem;
+  }
+
+  a { color: var(--accent-strong); text-underline-offset: 0.2em; }
+  a:focus-visible, .btn:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  /* hero */
+  .hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2.5rem;
+    margin-bottom: 3.5rem;
+  }
+  .hero-text { flex: 1 1 20rem; }
+  .brand { margin: 0 0 1rem; font-weight: 600; color: var(--muted); }
+  h1 {
+    margin: 0 0 1.25rem;
+    font-size: clamp(2.7rem, 9vw, 4.75rem);
+    line-height: 1.02;
+    letter-spacing: -0.025em;
+    font-weight: 800;
+  }
+  .lead { margin: 0; font-size: 1.2rem; max-width: 34rem; color: var(--muted); }
+
+  .logo-wrap {
+    order: 2;
+    flex: 0 0 auto;
+    padding: 0.5rem;
+  }
+  .logo {
+    display: block;
+    width: 10rem;
+    height: auto;
+  }
+  @media (max-width: 40rem) {
+    .logo-wrap { order: -1; padding: 0; }
+    .logo { width: 6rem; }
+  }
+
+  /* sections */
+  section { margin-top: 3rem; }
+  h2 {
+    margin: 0 0 1rem;
+    font-size: 1.6rem;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+
+  /* downloads */
+  .dl-main {
+    background: transparent;
+    border: 2px solid var(--accent);
+    border-radius: 14px;
+    padding: 1.5rem;
+  }
+  .dl-main h3 { margin: 0 0 0.35rem; font-size: 1.3rem; line-height: 1.25; }
+  .dl-main p { margin: 0 0 1.1rem; color: var(--muted); }
+  .btn {
+    display: inline-block;
+    padding: 0.7rem 1.25rem;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    background: var(--accent);
+    color: var(--on-accent);
+    border: 2px solid var(--accent);
+  }
+  .btn:hover { filter: brightness(1.08); }
+
+  .shot {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+
+  /* requirements */
+  dl.specs { margin: 0; }
+  dl.specs div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.5rem;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  dl.specs div:first-child { border-top: 1px solid var(--border); }
+  dl.specs dt { flex: 0 0 7rem; font-weight: 700; }
+  dl.specs dd { margin: 0; flex: 1 1 12rem; }
+
+  /* tested on */
+  ul.tested { margin: 0 0 1rem; padding-left: 1.25rem; }
+  ul.tested li { margin-bottom: 0.4rem; }
+  .note { color: var(--muted); margin: 0; }
+
+  /* help */
+  .help p { margin: 0 0 0.75rem; max-width: 36rem; }
+</style>
+</head>
+<body>
+<main>
+
+  <header class="hero">
+    <div class="hero-text">
+      <p class="brand">OmegaLinux</p>
+      <h1>Rehydrate your PC.</h1>
+      <p class="lead">A lightweight Linux distro with LXDE, made for low-cost, low-end and old hardware.</p>
+    </div>
+    <div class="logo-wrap">
+      <img class="logo" src="assets/oslogo.png" width="800" height="800" alt="OmegaLinux logo">
+    </div>
+  </header>
+
+  <img class="shot" src="assets/screenshot.png" alt="Screenshot of the OmegaLinux desktop">
+
+  <section id="download">
+    <h2>Download</h2>
+
+    <div class="dl-main">
+      <h3>OmegaLinux 4</h3>
+      <p>Based on Ubuntu 26.04</p>
+      <a class="btn" href="https://github.com/omega-linux/releases/releases/tag/4.0">Download</a>
+    </div>
+  </section>
+
+  <section id="requirements">
+    <h2>What you need</h2>
+    <dl class="specs">
+      <div><dt>Memory</dt><dd>1 GB of RAM (2 GB recommended)</dd></div>
+      <div><dt>Processor</dt><dd>1 core at 1.6 GHz</dd></div>
+      <div><dt>Storage</dt><dd>15 GB (HDD, SSD, eMMC and so on)</dd></div>
+    </dl>
+  </section>
+
+  <section id="tested">
+    <h2>Tested on</h2>
+    <ul class="tested">
+      <li>QEMU virtual machine with 2 GB of RAM</li>
+      <li>VMware Workstation with 1.5 GB of RAM</li>
+      <li>2018 Lenovo laptop with an AMD A6-9225 (a pretty bad CPU), with both 4 GB and 2 GB of RAM</li>
+      <li>2014 HP laptop with an Intel Core i3-3110M and 8 GB of RAM</li>
+      <li>Tablet with an Intel Atom and 2 GB of RAM (no, it isnt adapted for touch screens)</li>
+      <li>Desktop PC with an Intel Core i3-12100F and an RTX 3050</li>
+      <li>Samsung netbook with an Atom N450 and 2 GB of RAM</li>
+    </ul>
+    <p class="note">It ran nicely on all of them, though how it runs for you will depend on what you use it for.</p>
+  </section>
+
+  <section id="help" class="help">
+    <h2>Help and updates</h2>
+    <p>Found an issue? <a href="https://github.com/omega-linux/releases/issues">Open one on GitHub</a>.</p>
+    <p>For support, to chat with other users and to get updates, join the Telegram group <a href="https://t.me/pixelsotandroms">@pixelsotandroms</a>.</p>
+  </section>
+
+</main>
+</body>
+</html>
